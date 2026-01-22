@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.organizer_history.json
+organizer_debug.log
+config.yaml
+.DS_Store

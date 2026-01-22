@@ -1,0 +1,8 @@
+# Ignore the virtual environment
+venv/
+__pycache__/
+
+# Ignore personal logs and history
+.organizer_history.json
+organizer_debug.log
+.DS_Store
